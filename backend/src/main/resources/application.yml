@@ -1,0 +1,18 @@
+spring:
+  profiles:
+    default: demo
+  datasource:
+    url: ${DATABASE_URL:jdbc:postgresql://localhost:5432/finance_planner}
+    username: ${DATABASE_USERNAME:finance}
+    password: ${DATABASE_PASSWORD:finance}
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
+  flyway:
+    enabled: true
+  jackson:
+    default-property-inclusion: non_null
+finance:
+  projection:
+    calculation-version: 1

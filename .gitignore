@@ -1,0 +1,26 @@
+# Java / Gradle
+backend/.gradle/
+backend/build/
+*.class
+
+# Node / Next.js
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/.env.local
+.pnpm-store/
+
+# IDE and operating-system files
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Local project artifacts
+.gradle/
+.gradle-user-home*/
+build/
+outputs/
+work/
+we-are-implementing-an-industrial-grade-2/

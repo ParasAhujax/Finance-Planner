@@ -1,0 +1,13 @@
+{
+  "accounts": [
+    {"id":"8ee4d784-a5c7-4d42-b461-951f37c55f01","name":"HDFC Savings","type":"BANK","currency":"INR","openingBalance":128450.00},
+    {"id":"29e852e8-6925-4962-aa3f-69906bc64f3d","name":"Everyday Cash","type":"CASH","currency":"INR","openingBalance":4200.00},
+    {"id":"e8f8195f-00d6-467f-8e54-754e15ca4398","name":"ICICI Credit Card","type":"CREDIT_CARD","currency":"INR","openingBalance":18450.00}
+  ],
+  "transactions": [
+    {"id":"5fa8ef42-caf2-44df-a32f-ae7f27d6c0b5","type":"INCOME","accountId":"8ee4d784-a5c7-4d42-b461-951f37c55f01","amount":85000.00,"occurrenceDate":"2026-10-01","description":"Monthly salary"},
+    {"id":"4dc945fe-0c05-4e61-88a2-92bc6b5cb125","type":"EXPENSE","accountId":"8ee4d784-a5c7-4d42-b461-951f37c55f01","amount":12450.00,"occurrenceDate":"2026-10-05","description":"Home rent"},
+    {"id":"3c7ad8e5-d9e9-4f94-b49c-d27a27b14c58","type":"EXPENSE","accountId":"29e852e8-6925-4962-aa3f-69906bc64f3d","amount":1275.00,"occurrenceDate":"2026-10-12","description":"Groceries"},
+    {"id":"905646d0-7eff-42a5-b50d-38055e0a003f","type":"EXPENSE","accountId":"e8f8195f-00d6-467f-8e54-754e15ca4398","amount":3499.00,"occurrenceDate":"2026-10-18","description":"Internet and phone"}
+  ]
+}
